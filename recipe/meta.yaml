@@ -3,7 +3,7 @@
 
 package:
   name: r-bayestestr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0071a3e8ac99db84d81a3aaf45e6b61e13e9a7097610febc235713359f212b36
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
